@@ -2,6 +2,17 @@
 
 
 
+* [Lecture 18](./files/LecN18.pdf) :
+Posted on: 
+Wed 02 Dec 2026 08:22:54 AM CST
+ <b>Topics:</b> 
+ Eigenvalue problems. Introduction; Projection methods;
+ Subspace iteration; Arnoldi's method; Restarting; Deflation;
+ The symmetric Lanczos algorithm; Reorthogonalization;
+ Convergence of the Lanczos process; Lanczos biorthogonalization.
+  
+ 
+
 * [Lecture 17](./files/LecN17.pdf) :
 Posted on: 
 Mon Nov 23 08:53:58 AM CST 2026
