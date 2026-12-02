@@ -1,5 +1,13 @@
 #  CSCI 8314 - F26 -- Diaries, data, and more 
 
+## Dec 02 Lec. Diaries
+
+ * [Dec02_matlab](Dec02_matlab) Dec 02 matlab demos
+
+ * [Matlab script: powerit2.m](powerit2.m) Power iteration
+
+ *[Matlab script: mark.m](mark.m) Markov chain eample generator 
+
 ## Nov 23 Lec. Diaries
 
  * [Nov23_matlab](Nov23_matlab) Nov 23 matlab demos
