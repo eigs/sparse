@@ -2,6 +2,15 @@
 
 
 
+* [Lecture 19](./files/LecN19.pdf) :
+Posted on: 
+Mon 07 Dec 2026 09:11:31 AM CST
+ <b>Topics:</b> 
+ Graph coarsening; Graph coarsening in scientific computing;
+ Multilevel methods; Graph coarsening in Machine Learning.
+  
+ 
+
 * [Lecture 18](./files/LecN18.pdf) :
 Posted on: 
 Wed 02 Dec 2026 08:22:54 AM CST
