@@ -1,12 +1,20 @@
 #  CSCI 8314 - F26 -- Diaries, data, and more 
 
+## Dec 07 Lec. Diaries
+
+ * [Dec_07](Dec_07) Dec 07 matlab demos
+
+ * [Matlab script: subsit1.m](subsit1.m) Subspace iteration
+
+ * [Matlab script: arnoldi.m](arnoldi.m) Simple Arnoldi procedure for eigenvalue problems 
+
 ## Dec 02 Lec. Diaries
 
  * [Dec02_matlab](Dec02_matlab) Dec 02 matlab demos
 
  * [Matlab script: powerit2.m](powerit2.m) Power iteration
 
- *[Matlab script: mark.m](mark.m) Markov chain eample generator 
+ * [Matlab script: mark.m](mark.m) Markov chain eample generator 
 
 ## Nov 23 Lec. Diaries
 
